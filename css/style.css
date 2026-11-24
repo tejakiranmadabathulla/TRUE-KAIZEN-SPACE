@@ -11,7 +11,7 @@
   --space: #ff2e3e;
   --radius: 18px;
   --font-head: "Syne", system-ui, sans-serif;
-  --font-body: "Inter", system-ui, sans-serif;
+  --font-body: "Manrope", system-ui, sans-serif;
   --ease: cubic-bezier(.2, .8, .2, 1);
 }
 
@@ -129,7 +129,7 @@ h2 { font-size: clamp(2.2rem, 5vw, 3.8rem); margin: 1rem 0 1.4rem; }
 .info-list a, .info-list span { display: flex; gap: 1rem; align-items: center; padding: 1.1rem 1.3rem; border: 1px solid var(--border); border-radius: 14px; transition: border-color .3s; }
 .info-list a:hover { border-color: var(--gold); }
 .info-list i { color: var(--gold); width: 18px; }
-form.card { padding: clamp(1.6rem, 3.5vw, 2.6rem); border-radius: 22px; border: 1px solid var(--border); background: var(--surface); display: grid; gap: 1.1rem; }
+form.card { padding: clamp(1.6rem, 3.5vw, 2.6rem); border-radius: 22px; border: 1px solid var(--border); background: var(--surface); display: grid; gap: 1.1rem; position: relative; }
 .row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
 label { font-size: .82rem; color: var(--muted); display: grid; gap: .45rem; }
 input, select, textarea { width: 100%; font: inherit; color: var(--text); background: rgba(0, 0, 0, .35); border: 1px solid var(--border); border-radius: 12px; padding: .9rem 1rem; transition: border-color .3s, box-shadow .3s; }
