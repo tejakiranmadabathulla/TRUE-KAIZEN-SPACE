@@ -1,0 +1,48 @@
+import { Link } from "react-router-dom";
+import { CLIENTS } from "../data/clients.js";
+
+export default function CaseStudies() {
+  const hasLogos = CLIENTS.length > 0;
+
+  return (
+    <section className="section" id="case-studies">
+      <div className="container">
+        <div className="section-head">
+          <span className="eyebrow">Clients</span>
+          <h2>
+            Clients make moves <span className="accent">with us.</span>
+          </h2>
+          <p>
+            Real partnerships. Real strategy. We grow alongside the brands that choose TRUE KAIZEN SPACE —
+            logos appear here only with client approval.
+          </p>
+        </div>
+
+        {hasLogos ? (
+          <ul className="logo-wall logo-wall-filled" aria-label="Client logos">
+            {CLIENTS.map((c) => (
+              <li key={c.id} className="logo-cell">
+                <img src={c.logo} alt={c.name} loading="lazy" width={220} height={220} />
+                <span className="logo-name">{c.name}</span>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <ul className="logo-wall logo-wall-empty" aria-label="Client logo spaces">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <li key={i} className="logo-cell logo-placeholder">
+                <span>Logo soon</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        <div className="page-cta-row" style={{ marginTop: "2rem" }}>
+          <Link to="/#contact" className="btn btn-red">
+            Talk to Us
+          </Link>
+        </div>
+      </div>
+    </section>
+  );
+}

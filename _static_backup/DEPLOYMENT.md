@@ -38,11 +38,22 @@ This plan does **not**:
 
 ### Phase C — Host Space first (safest)
 
-1. Deploy `truekaizen-space/` to its own host (GitHub Pages / Netlify / Cloudflare Pages / Vercel)
-2. Create DNS: `space.truekaizen.org` → that host (CNAME or A/AAAA)
-3. Enable HTTPS
-4. Verify https://space.truekaizen.org loads and forms work
-5. **Studios at truekaizen.org remains unchanged**
+Studios is already on **GitHub Pages** (`FINAL-WEB-SITE` → `truekaizen.org`).
+DNS registrar: **GoDaddy** (`ns39/ns40.domaincontrol.com`).
+
+Recommended Space path (mirrors Studios, does not touch apex):
+
+1. Push `truekaizen-space/` to a **new** GitHub repo (e.g. `tejakiranmadabathulla/truekaizen-space`)
+2. Repo includes `CNAME` → `space.truekaizen.org`
+3. Enable GitHub Pages from `main` / root
+4. In GoDaddy DNS for `truekaizen.org`, add **only**:
+   - Type: `CNAME`
+   - Name: `space`
+   - Value: `tejakiranmadabathulla.github.io.`
+   - TTL: 600 (or default)
+5. Do **not** edit the apex `A`/`ALIAS` records that serve Studios
+6. Wait for HTTPS on https://space.truekaizen.org and verify forms
+7. **Studios at truekaizen.org remains unchanged**
 
 ### Phase D — Parent site (requires domain cutover plan)
 
