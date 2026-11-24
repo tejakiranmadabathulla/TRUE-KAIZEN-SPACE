@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://truekaizen.org/sitemap.xml
