@@ -744,19 +744,20 @@ form.panel .btn { justify-self: start; }
   gap: 0.7rem;
 }
 .site-footer .brand-mark {
-  width: 38px;
-  height: 38px;
-  border-radius: 10px;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  background: linear-gradient(145deg, #f4f6f8, #9aa3b0 50%, #f01e35);
+  display: block;
+  flex-shrink: 0;
+  line-height: 0;
+  width: 84px;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+  border-radius: 4px;
 }
 .site-footer .brand-mark img {
-  width: 88%;
+  display: block;
+  width: 84px;
   height: auto;
-  filter: invert(1) brightness(1.05);
-  mix-blend-mode: multiply;
+  object-fit: contain;
 }
 .site-footer .brand-text {
   display: flex;

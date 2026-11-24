@@ -24,20 +24,20 @@
   gap: 0.75rem;
 }
 .brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 11px;
-  display: grid;
-  place-items: center;
-  background: linear-gradient(145deg, #f4f6f8, #9aa3b0 45%, #f01e35);
-  box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.2), 0 8px 20px -10px rgba(240, 30, 53, 0.6);
-  overflow: hidden;
+  display: block;
+  flex-shrink: 0;
+  line-height: 0;
+  width: 84px;
+  height: auto;
+  overflow: visible;
+  background: transparent;
+  border-radius: 4px;
 }
 .brand-mark img {
-  width: 86%;
+  display: block;
+  width: 84px;
   height: auto;
-  filter: invert(1) brightness(1.1);
-  mix-blend-mode: multiply;
+  object-fit: contain;
 }
 .brand-text {
   display: flex;

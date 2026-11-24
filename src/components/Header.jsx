@@ -27,7 +27,7 @@ export default function Header() {
       <div className="container">
         <a href="#home" className="brand" aria-label="TRUE KAIZEN ORGANIZATIONS home">
           <span className="brand-mark" aria-hidden="true">
-            <img src="/chess-logo.png" alt="" width={40} height={25} />
+            <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
           </span>
           <span className="brand-text">
             <strong>TRUE KAIZEN</strong>

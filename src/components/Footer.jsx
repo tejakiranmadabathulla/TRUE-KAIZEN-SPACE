@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="foot-brand">
             <Link to="/" className="brand" aria-label="TRUE KAIZEN SPACE home">
               <span className="brand-mark" aria-hidden="true">
-                <img src="/chess-logo.png" alt="" width={36} height={22} />
+                <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
               </span>
               <span className="brand-text">
                 <strong>TRUE KAIZEN</strong>
