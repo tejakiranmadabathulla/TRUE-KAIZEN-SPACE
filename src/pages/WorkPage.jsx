@@ -1,7 +1,9 @@
 import { Link } from "react-router-dom";
 import { ArrowRight, Layers } from "lucide-react";
 import PageShell from "../components/PageShell.jsx";
+import ReelGrid from "../components/ReelGrid.jsx";
 import { CLIENTS } from "../data/clients.js";
+import { REELS } from "../data/reels.js";
 
 const WORK = CLIENTS.filter((c) => c.url);
 
@@ -21,9 +23,10 @@ export default function WorkPage() {
             </p>
           </div>
 
-          <div className="page-cta-row" style={{ marginTop: 0, marginBottom: "2.5rem" }}>
-            <Link to="/reels" className="btn btn-red">
-              Watch the reels <ArrowRight size={18} />
+          <ReelGrid reels={REELS} />
+          <div className="page-cta-row">
+            <Link to="/reels" className="btn btn-ghost">
+              Open the reels page <ArrowRight size={18} />
             </Link>
           </div>
 

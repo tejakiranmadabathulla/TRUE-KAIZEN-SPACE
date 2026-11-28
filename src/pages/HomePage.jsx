@@ -13,9 +13,9 @@ export default function HomePage() {
     <>
       <main>
         <Hero />
+        <Work />
         <About />
         <Services />
-        <Work />
         <CaseStudies />
         <Contact />
       </main>

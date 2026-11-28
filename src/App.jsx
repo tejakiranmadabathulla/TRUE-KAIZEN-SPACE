@@ -18,6 +18,7 @@ export default function App() {
         <Route path="/services/:id" element={<ServiceDetailPage />} />
         <Route path="/work" element={<WorkPage />} />
         <Route path="/reels" element={<ReelsPage />} />
+        <Route path="/reels/" element={<ReelsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
