@@ -77,6 +77,7 @@ export default function Hero() {
             <a href="#about">About</a>
             <Link to="/services">Services</Link>
             <Link to="/work">Our Work</Link>
+            <Link to="/reels">Reels</Link>
             <a href="#case-studies">Clients</a>
             <a href="#contact">Contact</a>
             <a href="#proposal" className="btn btn-red nav-cta">Get a Proposal</a>

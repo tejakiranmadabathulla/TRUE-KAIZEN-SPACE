@@ -28,6 +28,9 @@ export default function PageShell({ children, active = "services" }) {
             <Link to="/work" className={active === "work" ? "active" : undefined}>
               Our Work
             </Link>
+            <Link to="/reels" className={active === "reels" ? "active" : undefined}>
+              Reels
+            </Link>
             <Link to="/#case-studies">Clients</Link>
             <Link to="/#contact">Contact</Link>
             <Link to="/#proposal" className="btn btn-red nav-cta">

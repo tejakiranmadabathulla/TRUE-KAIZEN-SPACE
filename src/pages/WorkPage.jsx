@@ -21,6 +21,12 @@ export default function WorkPage() {
             </p>
           </div>
 
+          <div className="page-cta-row" style={{ marginTop: 0, marginBottom: "2.5rem" }}>
+            <Link to="/reels" className="btn btn-red">
+              Watch the reels <ArrowRight size={18} />
+            </Link>
+          </div>
+
           <div className="work-list">
             {WORK.map((client) => (
               <article className="work-feature" key={client.id}>

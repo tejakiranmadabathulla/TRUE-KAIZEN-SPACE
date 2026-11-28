@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage.jsx";
 import ServicesPage from "./pages/ServicesPage.jsx";
 import ServiceDetailPage from "./pages/ServiceDetailPage.jsx";
 import WorkPage from "./pages/WorkPage.jsx";
+import ReelsPage from "./pages/ReelsPage.jsx";
 
 const basename = (import.meta.env.BASE_URL || "/").replace(/\/$/, "");
 
@@ -16,6 +17,7 @@ export default function App() {
         <Route path="/services" element={<ServicesPage />} />
         <Route path="/services/:id" element={<ServiceDetailPage />} />
         <Route path="/work" element={<WorkPage />} />
+        <Route path="/reels" element={<ReelsPage />} />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
     </BrowserRouter>
