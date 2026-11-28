@@ -20,8 +20,8 @@ export default function ReelsPage() {
           </div>
           <ReelGrid reels={REELS} />
           <div className="page-cta-row">
-            <Link to="/work" className="btn btn-red">
-              View client work <ArrowRight size={18} />
+            <Link to="/clients" className="btn btn-red">
+              Our clients <ArrowRight size={18} />
             </Link>
             <Link to="/#contact" className="btn btn-ghost">
               Request examples

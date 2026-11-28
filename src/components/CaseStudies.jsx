@@ -5,10 +5,10 @@ export default function CaseStudies() {
   const hasLogos = CLIENTS.length > 0;
 
   return (
-    <section className="section" id="case-studies">
+    <section className="section alt" id="clients">
       <div className="container">
         <div className="section-head">
-          <span className="eyebrow">Clients</span>
+          <span className="eyebrow">Our Clients</span>
           <h2>
             Clients make moves <span className="accent">with us.</span>
           </h2>
@@ -58,8 +58,8 @@ export default function CaseStudies() {
         )}
 
         <div className="page-cta-row" style={{ marginTop: "2rem" }}>
-          <Link to="/#contact" className="btn btn-red">
-            Talk to Us
+          <Link to="/clients" className="btn btn-red">
+            Meet our clients
           </Link>
         </div>
       </div>
