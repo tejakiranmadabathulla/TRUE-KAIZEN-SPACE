@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import { EMAIL, FEATURED_SERVICE_IDS, getService, WHATSAPP } from "../data/services.js";
+import { publicUrl } from "../lib/publicUrl.js";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -10,7 +11,7 @@ export default function Footer() {
           <div className="foot-brand">
             <Link to="/" className="brand" aria-label="TRUE KAIZEN SPACE home">
               <span className="brand-mark" aria-hidden="true">
-                <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
+                <img src={publicUrl("/brand-logo.png?v=2")} alt="" width={723} height={411} />
               </span>
               <span className="brand-text">
                 <strong>TRUE KAIZEN</strong>

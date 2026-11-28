@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { publicUrl } from "../lib/publicUrl.js";
 import Footer from "./Footer.jsx";
 import FloatingActions from "./FloatingActions.jsx";
 import "../styles/sections.css";
@@ -11,7 +12,7 @@ export default function PageShell({ children, active = "services" }) {
         <div className="page-top-inner">
           <Link to="/" className="brand" aria-label="TRUE KAIZEN SPACE home">
             <span className="brand-mark" aria-hidden="true">
-              <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
+              <img src={publicUrl("/brand-logo.png?v=2")} alt="" width={723} height={411} />
             </span>
             <span className="brand-text">
               <strong>TRUE KAIZEN</strong>

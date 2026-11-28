@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { ArrowRight } from "lucide-react";
 import ServiceTicker from "./ServiceTicker.jsx";
+import { publicUrl } from "../lib/publicUrl.js";
 import "../styles/hero.css";
 
 export default function Hero() {
@@ -38,7 +39,7 @@ export default function Hero() {
     <section className="hero hero-ref" id="home" ref={root}>
       <div className="hero-photo" aria-hidden="true">
         <img
-          src="/hero-reference.jpg"
+          src={publicUrl("/hero-reference.jpg")}
           alt=""
           width={1920}
           height={1080}
@@ -64,7 +65,7 @@ export default function Hero() {
         <header className="site-top">
           <Link to="/" className="brand" aria-label="TRUE KAIZEN SPACE home">
             <span className="brand-mark" aria-hidden="true">
-              <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
+              <img src={publicUrl("/brand-logo.png?v=2")} alt="" width={723} height={411} />
             </span>
             <span className="brand-text">
               <strong>TRUE KAIZEN</strong>

@@ -2,6 +2,8 @@
  * Uploaded chess artwork (knight / king / rook) — preserved arrangement.
  * Metallic silver look via CSS filters on dark cinematic background.
  */
+import { publicUrl } from "../lib/publicUrl.js";
+
 export default function ChessLogo() {
   return (
     <div className="chess-stage" data-chess-stage>
@@ -10,7 +12,7 @@ export default function ChessLogo() {
       <div className="ring soft" />
       <img
         className="chess-logo"
-        src="/chess-logo.png"
+        src={publicUrl("/chess-logo.png")}
         alt="TRUE KAIZEN chess identity — king, knight and rook"
         width={550}
         height={343}

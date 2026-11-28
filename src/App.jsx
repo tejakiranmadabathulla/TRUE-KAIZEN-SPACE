@@ -5,9 +5,11 @@ import ServicesPage from "./pages/ServicesPage.jsx";
 import ServiceDetailPage from "./pages/ServiceDetailPage.jsx";
 import WorkPage from "./pages/WorkPage.jsx";
 
+const basename = (import.meta.env.BASE_URL || "/").replace(/\/$/, "");
+
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={basename || undefined}>
       <HashScroll />
       <Routes>
         <Route path="/" element={<HomePage />} />

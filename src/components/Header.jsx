@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
+import { publicUrl } from "../lib/publicUrl.js";
 import "../styles/header.css";
 
 const LINKS = [
@@ -27,7 +28,7 @@ export default function Header() {
       <div className="container">
         <a href="#home" className="brand" aria-label="TRUE KAIZEN ORGANIZATIONS home">
           <span className="brand-mark" aria-hidden="true">
-            <img src="/brand-logo.png?v=2" alt="" width={723} height={411} />
+            <img src={publicUrl("/brand-logo.png?v=2")} alt="" width={723} height={411} />
           </span>
           <span className="brand-text">
             <strong>TRUE KAIZEN</strong>
