@@ -626,10 +626,10 @@
   margin: 0 auto;
 }
 .logo-wall-filled {
-  grid-template-columns: repeat(3, minmax(0, 220px));
+  grid-template-columns: repeat(4, minmax(0, 200px));
   justify-content: center;
   gap: 1.25rem;
-  max-width: 760px;
+  max-width: 920px;
 }
 .logo-cell {
   display: grid;
@@ -661,6 +661,13 @@
 .logo-wall-filled .logo-cell img {
   max-height: 148px;
   width: 100%;
+  object-fit: contain;
+}
+.logo-cell.light {
+  background: #f6f4ef;
+}
+.logo-cell.light .logo-name {
+  color: #4b4b4b;
 }
 .logo-name {
   font-family: var(--font-head);
@@ -815,7 +822,7 @@ form.panel .btn { justify-self: start; }
 @media (max-width: 960px) {
   .grid-3, .grid-4, .process, .form-wrap, .foot-grid { grid-template-columns: 1fr 1fr; }
   .logo-wall { grid-template-columns: repeat(3, 1fr); }
-  .logo-wall-filled { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 100%; }
+  .logo-wall-filled { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 100%; }
   .about-stage { grid-template-columns: 1fr; }
   .about-visual { position: static; }
   .moves-grid { grid-template-columns: 1fr 1fr; }
@@ -826,7 +833,7 @@ form.panel .btn { justify-self: start; }
 @media (max-width: 600px) {
   .grid-3, .grid-4, .process, .form-wrap, .foot-grid, .row { grid-template-columns: 1fr; }
   .logo-wall { grid-template-columns: repeat(2, 1fr); }
-  .logo-wall-filled { grid-template-columns: 1fr; max-width: 280px; }
+  .logo-wall-filled { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 100%; }
   .moves-grid { grid-template-columns: 1fr; }
   form.panel .btn { justify-self: stretch; text-align: center; }
 }

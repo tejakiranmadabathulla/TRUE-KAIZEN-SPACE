@@ -21,7 +21,7 @@ export default function CaseStudies() {
         {hasLogos ? (
           <ul className="logo-wall logo-wall-filled" aria-label="Client logos">
             {CLIENTS.map((c) => (
-              <li key={c.id} className="logo-cell">
+              <li key={c.id} className={c.tone === "light" ? "logo-cell light" : "logo-cell"}>
                 <img src={c.logo} alt={c.name} loading="lazy" width={220} height={220} />
                 <span className="logo-name">{c.name}</span>
               </li>
